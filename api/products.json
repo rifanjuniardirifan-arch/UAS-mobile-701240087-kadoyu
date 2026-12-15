@@ -1,0 +1,12 @@
+{
+  "products": [
+    {"id": 1, "name": "Gelang Daisy", "category": "Gelang", "description": "Gelang manis untuk gaya sehari-hari.", "price": 15000, "imageUrl": ""},
+    {"id": 2, "name": "Kalung Minimalis", "category": "Kalung", "description": "Kalung sederhana dan elegan.", "price": 25000, "imageUrl": ""},
+    {"id": 3, "name": "Jepit Mutiara", "category": "Aksesoris rambut", "description": "Jepit rambut dengan detail mutiara.", "price": 12000, "imageUrl": ""},
+    {"id": 4, "name": "Cincin Zircon", "category": "Cincin", "description": "Cincin dengan permata zircon yang berkilau.", "price": 18000, "imageUrl": ""},
+    {"id": 5, "name": "Anting Tetesan", "category": "Anting", "description": "Anting model tetesan yang manis dan ringan dipakai.", "price": 14000, "imageUrl": ""},
+    {"id": 6, "name": "Gelang Mutiara Mini", "category": "Gelang", "description": "Gelang tali dengan butiran mutiara mungil.", "price": 17000, "imageUrl": ""},
+    {"id": 7, "name": "Hampers Mini Ulang Tahun", "category": "Hampers & Kado", "description": "Paket kado kecil berisi aksesoris pilihan, dikemas rapi dengan pita.", "price": 45000, "imageUrl": ""},
+    {"id": 8, "name": "Hampers Wisuda", "category": "Hampers & Kado", "description": "Hampers istimewa untuk hadiah wisuda, bisa ditambah kartu ucapan.", "price": 85000, "imageUrl": ""}
+  ]
+}
