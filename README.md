@@ -155,5 +155,3 @@ flutter analyze
 - **Repository GitHub (Public):https://github.com/rifanjuniardirifan-arch/uas-mobile-701240087-kadoyu
 - **APK Release:** [Masukkan tautan Google Drive APK di sini](https://drive.google.com/)
 - **Video Presentasi:** [Masukkan tautan YouTube/Google Drive di sini](https://youtube.com/)
-
-
