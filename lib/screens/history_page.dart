@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../providers/order_provider.dart';
 import '../providers/product_provider.dart';
@@ -30,7 +30,7 @@ class HistoryPage extends StatelessWidget {
         return ListView.separated(
           padding: const EdgeInsets.fromLTRB(16, 4, 16, 20),
           itemCount: orders.length,
-          separatorBuilder: (_, __) => const SizedBox(height: 10),
+          separatorBuilder: (_, _) => const SizedBox(height: 10),
           itemBuilder: (context, i) {
             final o = orders[i];
             final first = o.items.first;

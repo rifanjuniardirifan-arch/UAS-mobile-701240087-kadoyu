@@ -1,5 +1,5 @@
 import 'dart:math' as math;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Gambar produk digambar langsung dengan CustomPainter, jadi tidak butuh
 /// file aset. Gambar dipilih otomatis dari nama/kategori produk.
@@ -58,7 +58,7 @@ class ProductImage extends StatelessWidget {
               fit: BoxFit.cover,
               width: double.infinity,
               height: double.infinity,
-              errorBuilder: (_, __, ___) => art,
+              errorBuilder: (_, _, _) => art,
               loadingBuilder: (_, child, progress) => progress == null ? child : art,
             ),
     );

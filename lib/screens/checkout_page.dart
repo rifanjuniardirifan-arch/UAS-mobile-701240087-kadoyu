@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import '../models/checkout_options.dart';
 import '../providers/cart_provider.dart';
@@ -7,7 +7,6 @@ import '../services/auth_service.dart';
 import '../utils/format.dart';
 import '../widgets/common.dart';
 import '../widgets/product_image.dart';
-import 'package:flutter/foundation.dart';
 
 class CheckoutPage extends StatefulWidget {
   const CheckoutPage({super.key});

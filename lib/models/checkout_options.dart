@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum DeliveryOption {
   kirim('Dikirim ke alamat', 'Pesanan diantar ke alamat kamu', 10000, Icons.local_shipping_outlined),
