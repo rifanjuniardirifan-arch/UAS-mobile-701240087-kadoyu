@@ -152,6 +152,6 @@ flutter analyze
 
 ## 📦 Tautan Pengumpulan UAS
 
-- **Repository GitHub (Public):https://github.com/rifanjuniardirifan-arch/uas-mobile-701240087-kadoyu
-- **APK Release:** [Masukkan tautan Google Drive APK di sini](https://drive.google.com/)
-- **Video Presentasi:** [Masukkan tautan YouTube/Google Drive di sini](https://youtube.com/)
+- Repository GitHub (Public):https://github.com/rifanjuniardirifan-arch/uas-mobile-701240087-kadoyu
+- APK Release: https://github.com/rifanjuniardirifan-arch/uas-mobile-701240087-kadoyu/releases/download/v1.0.0/KADOYU_701240087_v1.0.0.apk
+- Video Presentasi:** [Masukkan tautan YouTube/Google Drive di sini](https://youtube.com/)
