@@ -7,6 +7,7 @@ import '../services/auth_service.dart';
 import '../utils/format.dart';
 import '../widgets/common.dart';
 import '../widgets/product_image.dart';
+import 'package:flutter/foundation.dart';
 
 class CheckoutPage extends StatefulWidget {
   const CheckoutPage({super.key});
