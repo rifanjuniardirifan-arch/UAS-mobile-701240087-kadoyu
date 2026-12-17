@@ -115,7 +115,7 @@ lib/
 1. Clone repository:
 
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPOSITORY.git
+https://github.com/rifanjuniardirifan-arch/uas-mobile-701240087-kadoyu
 ```
 
 2. Masuk ke direktori proyek:
@@ -152,18 +152,8 @@ flutter analyze
 
 ## 📦 Tautan Pengumpulan UAS
 
-- **Repository GitHub (Public):** [Masukkan tautan repository GitHub di sini](https://github.com/)
+- **Repository GitHub (Public):https://github.com/rifanjuniardirifan-arch/uas-mobile-701240087-kadoyu
 - **APK Release:** [Masukkan tautan Google Drive APK di sini](https://drive.google.com/)
 - **Video Presentasi:** [Masukkan tautan YouTube/Google Drive di sini](https://youtube.com/)
 
-> Pastikan tautan APK dan video sudah diatur agar dapat dibuka oleh dosen tanpa meminta izin akses.
 
-## 📝 Catatan
-
-README ini mendokumentasikan identitas, tujuan, fitur, teknologi, struktur proyek, cara menjalankan aplikasi, screenshot, dan hasil `flutter analyze`. Sebelum pengumpulan, lengkapi tautan repository, APK release, dan video presentasi dengan tautan asli.
-
----
-
-**Dikembangkan oleh Rif’an Juniardi**  
-Program Studi Sistem Informasi — UIN Sulthan Thaha Saifuddin Jambi  
-UAS Pemrograman Mobile — Kelas SI 5C
